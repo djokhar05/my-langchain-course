@@ -17,6 +17,8 @@ dependencies = [
     "langchain-tavily>=0.2.18",
     "python-env>=1.0.0",
     "tavily-python>=0.8.5",
+    "langchain-ollama>=1.1.0",
+    "langchain-google-genai>=4.5.0",
 ]
 
 [project.scripts]
